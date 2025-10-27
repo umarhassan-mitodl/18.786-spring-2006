@@ -4,8 +4,6 @@ description: This file contains the questions asked in the midterm exam.
 file: /courses/18-786-topics-in-algebraic-number-theory-spring-2006/11b0dd0460ff811d2d04cf06dee3a9ee_midterm.pdf
 file_size: 71279
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Exams
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

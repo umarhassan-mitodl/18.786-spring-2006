@@ -2,8 +2,6 @@
 content_type: page
 description: syllabus sections contains the information about prerequisites, problem
   sets, grading criteria etc.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Syllabus
@@ -43,7 +41,7 @@ For arithmetic geometry (like curves over finite fields), try: Lorenzini, Dino. 
 
 For modular forms, try: Diamond, Fred, and Jerry Shurman. _A First Course in Modular Forms_. New York, NY: Springer, c2005. ISBN: 038723229X.
 
-There are lots of useful course notes available from James Milne's [Web site](http://www.jmilne.org/): Look for "Algebraic Number Theory," and perhaps "Class Field Theory."
+There are lots of useful course notes available from James Milne's {{% resource_link "fb0e95e4-3828-40c0-ac58-2f5e8cf2c643" "Web site" %}}: Look for "Algebraic Number Theory," and perhaps "Class Field Theory."
 
 Course Requirements
 -------------------

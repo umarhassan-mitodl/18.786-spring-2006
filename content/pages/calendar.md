@@ -2,8 +2,6 @@
 content_type: page
 description: Calendar section contains the topics and the key dates for the assignments
   covered in the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Calendar

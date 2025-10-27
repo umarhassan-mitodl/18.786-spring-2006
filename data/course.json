@@ -22,7 +22,6 @@
     "website": "18-786-topics-in-algebraic-number-theory-spring-2006"
   },
   "course_title": "Topics in Algebraic Number Theory",
-  "hide_download": true,
   "course_description": "This course is a first course in algebraic number theory. Topics to be covered include number fields, class numbers, Dirichlet's units theorem, cyclotomic fields, local fields, valuations, decomposition and inertia groups, ramification, basic analytic methods, and basic class field theory. An additional theme running throughout the course will be the use of computer algebra to investigate number-theoretic questions; this theme will appear primarily in the problem sets.\n",
   "department_numbers": [
     "18"
@@ -33,7 +32,6 @@
     "content": "6200e3fa-726e-af26-957a-02f08505435e",
     "website": "18-786-topics-in-algebraic-number-theory-spring-2006"
   },
-  "hide_download_original": true,
   "learning_resource_types": [
     "Problem Sets",
     "Exams"
